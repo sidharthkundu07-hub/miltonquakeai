@@ -13,7 +13,7 @@ sensor_bp = Blueprint("sensor", __name__)
 # ---------------------------------------------------------------------------
 ALERT_MESSAGE = (
     "🚨 RED ALERT!\n\n"
-    "AlertQuake AI has detected possible earthquake activity.\n\n"
+    "Milton AI has detected possible earthquake activity.\n\n"
     "In case of an EMERGENCY dial 112."
 )
 
