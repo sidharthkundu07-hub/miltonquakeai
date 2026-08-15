@@ -37,7 +37,7 @@ ALERT_MESSAGE = (
 
 # --- WhatsApp account ---
 WHATSAPP_SID = "AC006d3c35c2b16f01bcfc49621dff7c86"
-WHATSAPP_TOKEN = "c0bcbf3045dbb676e08b222e82899f29"
+WHATSAPP_TOKEN = "2974d71b1398e065fb9d8c0103a9da82"
 WHATSAPP_FROM = "whatsapp:+14155238886"
 WHATSAPP_TO = "whatsapp:+917003919438"
 
@@ -103,7 +103,7 @@ def send_sms_alert():
 # ---------------------------------------------------------------------------
 _lock = Lock()
 data = {
-    "vib": 3.2,
+    "vib": 50.2,
     "tilt": 0.8,
     "seis": 1.5,
     "temp": 28.0,
