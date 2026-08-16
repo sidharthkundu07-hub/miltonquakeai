@@ -42,10 +42,10 @@ WHATSAPP_FROM = "whatsapp:+14155238886"
 WHATSAPP_TO = "whatsapp:+917003919438"
 
 # --- SMS account ---
-SMS_SID = "AC0a0fbcf15ff135a8fc83e7a4f9d1f96e"
-SMS_TOKEN = "374a620bf8e96fcc3754b460b79f02ae"
+SMS_SID = "AC406f44a52912347db27057e51177269e"
+SMS_TOKEN = "0d4c3faf8b088c9fe78c847b51700f80"
 SMS_FROM = "+14783162210"
-SMS_TO = "+919038714944"
+SMS_TO = "+919993522071"
 
 
 # ---------------------------------------------------------------------------
