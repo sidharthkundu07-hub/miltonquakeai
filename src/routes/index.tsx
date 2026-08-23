@@ -196,7 +196,7 @@ function useLiveSensors(thresholds: Thresholds) {
 useEffect(() => {
   const fetchData = async () => {
     try {
-      const response = await fetch("https://miltonquakeai.onrender.com/api/sensor");
+      const response = await fetch("https://miltonquakeai-0ja5.onrender.com/api/sensor");
       const data = await response.json();
 
       // Update sensor cards
