@@ -199,7 +199,7 @@ useEffect(() => {
       const response = await fetch("https://miltonquakeai-0ja5.onrender.com/api/sensor");
       const data = await response.json();
 
-      // Update sensor cards
+      // Update sensor cards 
       setReadings((prev) =>
         prev.map((sensor) => ({
           ...sensor,
