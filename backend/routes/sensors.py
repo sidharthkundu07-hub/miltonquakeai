@@ -121,7 +121,7 @@ RISK_THRESHOLDS = {
     "tilt": 3.0,
     "seis": 6.0,
 }
-ALERT_COOLDOWN_SECONDS = 300
+ALERT_COOLDOWN_SECONDS = 60
 _alert_cooldown_until = 0.0
 
 
